@@ -626,3 +626,8 @@ We can then list the device with `cat /proc/devices`. Which we can then use the 
 `sudo mknod /dev/edu c 241 0`
 
 
+# Creating monitors
+
+
+## Creating tracers
+## Linux Runtime verification
