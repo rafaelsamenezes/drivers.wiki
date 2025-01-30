@@ -2,10 +2,10 @@ This project is intend to work in an emulation platform based on QEMU. In this w
 
 # Preparations
 
-## Dependencies
+## Host
 
+- Ubuntu 24.04
 - QEMU. The latest version of QEMU should be used. If the custom devices are used, then you need to compile the fork at https://github.com/rafaelsamenezes/qemu
-- A Linux host. I use Ubuntu server 24.04.
 
 ## Preparing the VM
 
